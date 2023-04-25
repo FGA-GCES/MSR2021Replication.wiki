@@ -3,7 +3,7 @@ Mais detalhes sobre as issues dessa Sprint podem ser encontrados na página [```
 
 | Integrantes | Issue | PR | Foi "merjado"? | Commits indiviuais (sem contar os de merge) | Commits pareados | 
 |--|--|--|--|--|--|
-| Preencher | [MSR2021Replication - XXXX]() | [MSR2021Replication - XXXX]() | - | Fulano: N commits | - |
+| Todos os participantes do grupo | Sem issue técnica | - | - | - | - |
 
 
 # Sprint 2
